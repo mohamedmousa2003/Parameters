@@ -1,13 +1,15 @@
+import 'package:flutter/cupertino.dart';
+
 void main() {
 
- print(addPositionalParameters(3,4));
- print("###########################");
+  debugPrint(addPositionalParameters(3,4) as String?);
+ debugPrint("###########################");
 
  //? Optional Positional Parameters
- print(addOptionalPositionalParameters(1,2 ,3));
- print("###########################");
- print(addOptionalPositionalParameters(1,2 ,3,5));
- print("###########################");
+ debugPrint(addOptionalPositionalParameters(1,2 ,3) as String?);
+ debugPrint("###########################");
+ debugPrint(addOptionalPositionalParameters(1,2 ,3,5) as String?);
+ debugPrint("###########################");
 
  //? Named Parameters
   print(addOptionalNamedParameters());
